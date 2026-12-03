@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rota de Fuga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <header class="topo">
+        <div class="marca">
+            <svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="15" cy="4.5" r="2"/><path d="M9 21l3-5 3 2 1-5-4-3-3 3H5"/><path d="M12 11l4 1 3-2"/><path d="M2 12h3M1 16h4"/></svg>
+            <h1>Rota de <span>Fuga</span></h1>
+        </div>
+        <nav class="menu" aria-label="Menu">
+            <button class="menu-btn ativo" title="Início" aria-label="Início"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></button>
+        </nav>
+    </header>
+
+    <section class="cards" aria-label="Resumo financeiro">
+        <article class="resumo saldo">
+            <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H5a2 2 0 0 1 0-4h13v4"/><path d="M3 5v14a2 2 0 0 0 2 2h15V7"/><circle cx="16.5" cy="14" r="1.2" fill="currentColor"/></svg></span>
+            <div><h3>Saldo</h3><p id="saldo">R$ 0.00</p></div>
+        </article>
+        <article class="resumo ganho">
+            <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></span>
+            <div><h3>Ganhos</h3><p id="ganhos">R$ 0.00</p></div>
+        </article>
+        <article class="resumo gasto">
+            <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 13l7 7 7-7"/></svg></span>
+            <div><h3>Gastos</h3><p id="gastos">R$ 0.00</p></div>
+        </article>
+        <article class="resumo investimento">
+            <span class="icone"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="14" width="4" height="6" rx="1"/><rect x="10" y="9" width="4" height="11" rx="1"/><rect x="17" y="4" width="4" height="16" rx="1"/></svg></span>
+            <div><h3>Investimentos</h3><p id="investimentos">R$ 0.00</p></div>
+        </article>
+    </section>
+
+    <section class="destaque">
+        <div class="ilustracao" aria-hidden="true">
+            <svg viewBox="0 0 260 260">
+                <defs>
+                    <linearGradient id="gCarteira" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b3df0"/><stop offset="1" stop-color="#3b1a9e"/></linearGradient>
+                    <linearGradient id="gAba" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6a2fe0"/><stop offset="1" stop-color="#4a22b8"/></linearGradient>
+                    <linearGradient id="gMoeda" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd966"/><stop offset="1" stop-color="#f0a017"/></linearGradient>
+                    <radialGradient id="gBrilho"><stop offset="0" stop-color="#7b3df0" stop-opacity=".55"/><stop offset="1" stop-color="#7b3df0" stop-opacity="0"/></radialGradient>
+                </defs>
+                <circle cx="135" cy="130" r="115" fill="url(#gBrilho)"/>
+                <path d="M62 120l36-34 22 16 40-46" fill="none" stroke="#8a52f5" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M158 40l30-4-6 30z" fill="#8a52f5" stroke="#8a52f5" stroke-width="8" stroke-linejoin="round"/>
+                <rect x="170" y="52" width="26" height="100" rx="5" fill="#6a2fe0"/>
+                <rect x="48" y="112" width="150" height="112" rx="22" fill="url(#gCarteira)"/>
+                <rect x="48" y="112" width="150" height="30" rx="15" fill="#9a66ff" opacity=".35"/>
+                <rect x="150" y="150" width="62" height="44" rx="16" fill="url(#gAba)"/>
+                <circle cx="176" cy="172" r="8" fill="#c9b0ff"/>
+                <g>
+                    <rect x="22" y="170" width="46" height="60" rx="8" fill="#e8920f"/>
+                    <ellipse cx="45" cy="170" rx="23" ry="9" fill="#ffd966"/>
+                    <ellipse cx="45" cy="186" rx="23" ry="9" fill="#ffc43a"/>
+                    <ellipse cx="45" cy="204" rx="23" ry="9" fill="#ffd966"/>
+                </g>
+                <circle cx="205" cy="212" r="30" fill="#d98a0c"/>
+                <circle cx="203" cy="208" r="28" fill="url(#gMoeda)"/>
+                <text x="203" y="219" text-anchor="middle" font-size="32" font-weight="700" fill="#b9700a" font-family="Inter, Arial, sans-serif">$</text>
+            </svg>
+        </div>
+
+        <div class="formulario">
+            <h2>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M12 13v3"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M9 17.5l2-2M15 17.5l-2-2"/></svg>
+                Rota de <span>Fuga</span>
+            </h2>
+
+            <form id="formTransacao">
+                <label class="campo">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 17.3V21h3.7L17.8 9.9l-3.7-3.7L3 17.3zM20.7 7a1 1 0 0 0 0-1.4l-2.3-2.3a1 1 0 0 0-1.4 0l-1.8 1.8 3.7 3.7L20.7 7z"/></svg>
+                    <input type="text" id="descricao" placeholder="Descrição" required>
+                </label>
+
+                <label class="campo">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15.5V19h-2v-1.5c-1.4-.2-2.5-.9-3-1.9l1.7-1c.3.6.9 1 1.8 1 .9 0 1.5-.4 1.5-1 0-.6-.4-.9-1.800-1.300-1.800-.5-3-1.100-3-2.700 0-1.200.9-2.100 2.300-2.400V6h2v1.600c1 .2 1.800.7 2.300 1.500l-1.600 1c-.3-.5-.8-.8-1.500-.8-.8 0-1.200.4-1.200.9 0 .5.4.8 1.700 1.200 1.700.5 3.100 1.100 3.100 2.800 0 1.300-1 2.200-2.300 2.500z"/></svg>
+                    <input type="number" id="valor" placeholder="0.00" step="0.01" required>
+                </label>
+
+                <label class="campo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 10h18M8 2v4M16 2v4"/></svg>
+                    <input type="date" id="data" required>
+                </label>
+
+                <label class="campo">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.4 11.6l-9-9A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7c0 .5.2 1 .6 1.400l9 9a2 2 0 0 0 2.800 0l7-7a2 2 0 0 0 0-2.800zM6.500 8A1.500 1.500 0 1 1 6.500 5a1.500 1.500 0 0 1 0 3z"/></svg>
+                    <select id="tipo" aria-label="Tipo">
+                        <option value="ganho">Ganho</option>
+                        <option value="gasto">Gasto</option>
+                        <option value="investimento">Investimento</option>
+                    </select>
+                </label>
+
+                <button type="submit" class="btnSalvar">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3h11l5 5v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm2 2v5h8V5H7zm5 8a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+                    Salvar
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <section class="transacoes">
+        <div class="transacoes-topo">
+            <h2>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+                Transações
+            </h2>
+            <select id="filtro" class="filtro" aria-label="Filtrar por tipo">
+                <option value="todos">Todos</option>
+                <option value="ganho">Ganhos</option>
+                <option value="gasto">Gastos</option>
+                <option value="investimento">Investimentos</option>
+            </select>
+        </div>
+
+        <div class="tabela-scroll">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Tipo</th>
+                        <th>Valor</th>
+                        <th>Descrição</th>
+                        <th class="acoes">Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="tabela"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer class="rodape">
+        <span class="rodape-logo" aria-hidden="true">🪐</span>
+        <span>Dev <strong>Theo Renan</strong></span>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
